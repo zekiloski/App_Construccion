@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460">
-<style>.hook{transform-origin:388px 52px;animation:sway 5s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}@media(prefers-reduced-motion:reduce){.hook{animation:none}}</style>
+<style>.hook{transform-origin:388px 52px;animation:sway 5s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}.c1{animation:drift 60s linear infinite}.c2{animation:drift 85s linear -30s infinite}.c3{animation:drift 70s linear -50s infinite}@keyframes drift{from{transform:translateX(-220px)}to{transform:translateX(720px)}}.blink{animation:blink 1.6s steps(1) infinite}@keyframes blink{50%{opacity:.15}}.load{animation:lift 7s ease-in-out infinite}.rope{transform-box:view-box;transform-origin:388px 60px;animation:rope 7s ease-in-out infinite}@keyframes rope{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.63)}}@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-34px)}}@media(prefers-reduced-motion:reduce){.hook,.rope,.c1,.c2,.c3,.blink,.load{animation:none}}</style>
       <defs>
         <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb9df"/><stop offset="1" stop-color="#d9e7f2"/></linearGradient>
         <linearGradient id="slab" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9b4aa"/><stop offset="1" stop-color="#d8d3c9"/></linearGradient>
@@ -10,17 +10,18 @@
       <g clip-path="url(#cut)">
         <rect width="600" height="460" fill="url(#sky)"/>
         <circle cx="510" cy="86" r="34" fill="#fff3d6"/>
+        <g class="c1"><g transform="translate(0 70) scale(1)" fill="#fff" opacity=".85"><ellipse cx="40" cy="20" rx="40" ry="14"/><circle cx="28" cy="10" r="16"/><circle cx="52" cy="6" r="20"/></g></g><g class="c2"><g transform="translate(0 120) scale(0.7)" fill="#fff" opacity=".85"><ellipse cx="40" cy="20" rx="40" ry="14"/><circle cx="28" cy="10" r="16"/><circle cx="52" cy="6" r="20"/></g></g><g class="c3"><g transform="translate(0 30) scale(0.55)" fill="#fff" opacity=".85"><ellipse cx="40" cy="20" rx="40" ry="14"/><circle cx="28" cy="10" r="16"/><circle cx="52" cy="6" r="20"/></g></g>
         <!-- ciudad lejana -->
         <g fill="#b7cde0"><rect x="0" y="250" width="60" height="140"/><rect x="66" y="220" width="44" height="170"/><rect x="430" y="236" width="56" height="160"/><rect x="492" y="262" width="50" height="130"/><rect x="546" y="210" width="60" height="180"/></g>
         <g fill="#a3bcd3"><rect x="20" y="290" width="70" height="110"/><rect x="470" y="300" width="80" height="100"/></g>
         <!-- grúa -->
         <rect x="96" y="40" width="22" height="352" fill="url(#lat)" stroke="#c98a0e" stroke-width="3"/>
         <rect x="60" y="40" width="360" height="20" fill="url(#lat)" stroke="#c98a0e" stroke-width="3"/>
-        <rect x="56" y="58" width="34" height="26" fill="#4a5055"/>
+        <rect x="56" y="58" width="34" height="26" fill="#4a5055"/><circle class="blink" cx="420" cy="38" r="5" fill="#ff3b2f"/><circle class="blink" cx="107" cy="12" r="4" fill="#ff3b2f"/>
         <rect x="100" y="62" width="30" height="24" rx="3" fill="#e0a21a"/><rect x="106" y="67" width="18" height="10" fill="#cfe3f3"/>
         <path d="M107 40L107 14L68 40M107 14L420 40" fill="none" stroke="#4a5055" stroke-width="2"/>
-        <g class="hook"><path d="M388 60V152" stroke="#2f3337" stroke-width="2"/><path d="M382 152h12v8a6 6 0 1 1-12 0" fill="none" stroke="#2f3337" stroke-width="3"/>
-          <path d="M388 166L362 196M388 166L414 196" stroke="#2f3337" stroke-width="1.6"/><rect x="350" y="196" width="76" height="30" fill="url(#brk)"/><rect x="350" y="222" width="76" height="6" fill="#7a5a33"/></g>
+        <g class="hook"><path class="rope" d="M388 60V152" stroke="#2f3337" stroke-width="2"/><g class="load"><path d="M382 152h12v8a6 6 0 1 1-12 0" fill="none" stroke="#2f3337" stroke-width="3"/>
+          <path d="M388 166L362 196M388 166L414 196" stroke="#2f3337" stroke-width="1.6"/><rect x="350" y="196" width="76" height="30" fill="url(#brk)"/><rect x="350" y="222" width="76" height="6" fill="#7a5a33"/></g></g>
         <!-- edificio en obra -->
         <rect x="190" y="388" width="260" height="10" fill="#8d887f"/>
         <g>
@@ -48,6 +49,6 @@
         <path d="M148 394q30-56 66 0z" fill="#d8b77c"/><path d="M181 342q16 22 33 52h-20z" fill="#c4a066"/>
         <g transform="translate(516 360)"><path d="M0 0h52l-10 22H8z" fill="#c4441c"/><path d="M4 2h44" stroke="#e8673d" stroke-width="3"/><circle cx="14" cy="28" r="6" fill="#2f3337"/><path d="M48 4l20-4" stroke="#4a5055" stroke-width="4" stroke-linecap="round"/></g>
         <!-- placa de obra -->
-        <g transform="translate(176 420)"><rect width="150" height="30" rx="3" fill="#fff"/><rect width="8" height="30" fill="#c4441c"/><text x="18" y="20" font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="16" fill="#1d1f1c">OBRA EN EJECUCIÓN</text></g>
+        <g transform="translate(176 420)"><rect width="150" height="30" rx="3" fill="#fff"/><rect width="8" height="30" fill="#c4441c"/><text x="18" y="20" textLength="122" lengthAdjust="spacingAndGlyphs" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="16" fill="#1d1f1c">OBRA EN EJECUCIÓN</text></g>
       </g>
 </svg>

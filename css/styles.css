@@ -126,6 +126,6 @@ footer a:hover{text-decoration:underline}
 .float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.25)}
 .float img{width:34px;height:34px}
 .float:hover{background:#18864a}
-@media(max-width:960px){.links{display:none}.svc,.paygrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pc.main{grid-column:1/-1}.svc .col:last-child{grid-column:1/-1}}
+@media(max-width:960px){.svc,.paygrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pc.main{grid-column:1/-1}.svc .col:last-child{grid-column:1/-1}}
 @media(max-width:760px){.hero .wrap,.free .wrap,.contact .wrap,.head,.covgrid{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}}
 @media(max-width:600px){body{font-size:16px}.svc,.paygrid{grid-template-columns:minmax(0,1fr)}.nav .btn span{display:none}.nav .btn{padding:0 12px}.facts b{font-size:18px}.row2{grid-template-columns:minmax(0,1fr)}.info div{grid-template-columns:minmax(0,1fr);gap:2px}.stops{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}.btn{white-space:normal}}

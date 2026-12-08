@@ -11,25 +11,35 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/effects.css">
 </head>
 <body>
 
-<header>
+<header id="top">
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
   <nav class="nav" aria-label="Principal">
     <a class="logo" href="#inicio" aria-label="Construcción y Reformas, inicio">
       <img src="img/logo.svg" alt="" width="40" height="40">
       <span><b>Construcción y Reformas</b><small>ABCD y litoral</small></span>
     </a>
-    <div class="links">
+    <div class="links" id="menu">
       <a href="#servicios">Servicios</a>
       <a href="#cobertura">Cobertura</a>
       <a href="#presupuesto">Presupuesto gratis</a>
       <a href="#pago">Pagos</a>
       <a href="#contacto">Contacto</a>
+      <div class="lang" role="group" aria-label="Idioma">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        <button type="button" data-lang="es" aria-pressed="true" title="Español">ES</button>
+        <button type="button" data-lang="pt" aria-pressed="false" title="Português">PT</button>
+      </div>
+      <a class="btn wa js-wa drawer-cta" href="#"><img src="img/whatsapp.svg" alt="" aria-hidden="true">Presupuesto por WhatsApp</a>
     </div>
     <a class="btn wa js-wa" href="#" aria-label="Escribir por WhatsApp"><img src="img/whatsapp.svg" alt="" aria-hidden="true"><span>WhatsApp</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
   </nav>
 </header>
+<div class="scrim" id="scrim" hidden></div>
 
 <main>
 <section class="hero band" id="inicio">
@@ -37,6 +47,7 @@
     <div>
       <h1>Construcción y Reformas</h1>
       <p class="slogan">Construimos con solidez. Reformamos con detalle.</p>
+      <p class="spec">Especialistas en <span class="rot" aria-hidden="true"><span><b>obra nueva</b><b>reformas integrales</b><b>cocinas y baños</b><b>pintura y acabados</b><b>obra nueva</b></span></span><span class="sr">obra nueva, reformas integrales, cocinas y baños, pintura y acabados</span></p>
       <p class="lead">Obra nueva, ampliaciones, reformas integrales y acabados para casas, departamentos y comercios en la región del ABCD y el litoral. Un solo equipo responsable desde el proyecto hasta la entrega de llaves.</p>
       <div class="cta">
         <a class="btn wa js-wa" href="#"><img src="img/whatsapp.svg" alt="" aria-hidden="true">Pedir presupuesto por WhatsApp</a>
@@ -48,9 +59,16 @@
         <div><b>ABCD + litoral</b><span>área de atención</span></div>
       </div>
     </div>
-    <img class="scene" src="img/hero.svg" alt="Ilustración de un edificio en construcción con grúa, andamio y ladrillos" width="600" height="460">
+    <div class="scene-wrap"><img class="scene" id="scene" src="img/hero.svg" alt="Ilustración de un edificio en construcción con grúa, andamio y ladrillos" width="600" height="460"></div>
   </div>
 </section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Obra nueva</span><span>Ampliaciones</span><span>Reformas integrales</span><span>Cocinas y baños</span><span>Electricidad</span><span>Hidráulica</span><span>Impermeabilización</span><span>Pintura</span><span>Porcelanato</span><span>Drywall</span><span>Techos</span>
+    <span>Obra nueva</span><span>Ampliaciones</span><span>Reformas integrales</span><span>Cocinas y baños</span><span>Electricidad</span><span>Hidráulica</span><span>Impermeabilización</span><span>Pintura</span><span>Porcelanato</span><span>Drywall</span><span>Techos</span>
+  </div>
+</div>
 
 <section class="band" id="servicios">
   <div class="wrap">
@@ -230,8 +248,13 @@
   <div class="wrap legal">© <span id="yr"></span> Construcción y Reformas. El número de WhatsApp es de ejemplo y debe reemplazarse por el real.</div>
 </footer>
 
-<a class="float js-wa" href="#" aria-label="Contactar por WhatsApp"><img src="img/whatsapp.svg" alt="" aria-hidden="true"></a>
+<div class="fab">
+  <p class="bubble" id="bubble">¿Presupuesto gratis? <b>Escríbenos</b><button type="button" id="bubbleX" aria-label="Cerrar aviso">×</button></p>
+  <a class="float js-wa" href="#" aria-label="Contactar por WhatsApp"><img src="img/whatsapp.svg" alt="" aria-hidden="true"></a>
+</div>
+<a class="totop" id="totop" href="#inicio" aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
+<script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
