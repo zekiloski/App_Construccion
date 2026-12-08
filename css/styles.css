@@ -4,9 +4,9 @@
    COLOUR hormigón #e6e2da, tinta #1d1f1c, ladrillo #c4441c, azul plano #1d4f80; noche #16181a
    TYPE   Barlow Condensed 800 (rótulos) + Barlow (texto)
    LAYOUT escritorio: título y llamadas a la izquierda, escena a la derecha 55%; móvil: título, escena, botones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16181a);--con:light-dark(#e6e2da,#202326);--ink:light-dark(#1d1f1c,#ecebe7);--mute:light-dark(#55585a,#a9adb0);--brick:light-dark(#c4441c,#e8673d);--blue:light-dark(#1d4f80,#6ea5dc);--deep:light-dark(#163d63,#0f2236);--line:light-dark(#cfcac0,#34383c);--card:light-dark(#ffffff,#1d2023);--wa:#1f9e55}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--con:#e6e2da;--ink:#1d1f1c;--mute:#55585a;--brick:#c4441c;--blue:#1d4f80;--deep:#163d63;--line:#cfcac0;--card:#ffffff;--wa:#1f9e55;--glass:rgba(255,255,255,.94);--hover:rgba(0,0,0,.06);--grid:rgba(29,79,128,.12);--glow:rgba(196,68,28,.22);--tint:#f9ece7;--ring:rgba(29,79,128,.18)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#16181a;--con:#202326;--ink:#ecebe7;--mute:#a9adb0;--brick:#e8673d;--blue:#6ea5dc;--deep:#0f2236;--line:#34383c;--card:#1d2023;--glass:rgba(22,24,26,.94);--hover:rgba(255,255,255,.08);--grid:rgba(110,165,220,.12);--glow:rgba(232,103,61,.22);--tint:#2a221f;--ring:rgba(110,165,220,.25)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#16181a;--con:#202326;--ink:#ecebe7;--mute:#a9adb0;--brick:#e8673d;--blue:#6ea5dc;--deep:#0f2236;--line:#34383c;--card:#1d2023;--glass:rgba(22,24,26,.94);--hover:rgba(255,255,255,.08);--grid:rgba(110,165,220,.12);--glow:rgba(232,103,61,.22);--tint:#2a221f;--ring:rgba(110,165,220,.25)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
@@ -23,10 +23,10 @@ a{color:inherit}
 .btn.wa{background:var(--wa);color:#fff}
 .btn.wa:hover{background:#18864a}
 .btn.ghost{border-color:currentColor}
-.btn.ghost:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.btn.ghost:hover{background:var(--hover)}
 .btn img{width:22px;height:22px;flex:none}
 /* navegación */
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:var(--glass);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
 .logo img{width:40px;height:40px;flex:none}

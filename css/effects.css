@@ -15,7 +15,7 @@ header.scrolled .nav{padding-block:6px}
 .drawer-cta{display:none}
 
 /* ---------- Menú hamburguesa ---------- */
-.burger{display:none;width:46px;height:46px;border:0;border-radius:8px;background:var(--con);color:var(--ink);cursor:pointer;position:relative;flex:none}
+.burger{display:none;z-index:21;width:46px;height:46px;border:0;border-radius:8px;background:var(--con);color:var(--ink);cursor:pointer;position:relative;flex:none}
 .burger i{position:absolute;left:12px;right:12px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s,opacity .2s}
 .burger i:nth-child(1){top:15px}
 .burger i:nth-child(2){top:22px}
@@ -46,9 +46,9 @@ header.scrolled .nav{padding-block:6px}
 
 /* ---------- Portada ---------- */
 .hero{position:relative;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:-60px;z-index:-1;background-image:linear-gradient(color-mix(in srgb,var(--blue) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--blue) 12%,transparent) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);animation:grid 24s linear infinite}
+.hero::before{content:"";position:absolute;inset:-60px;z-index:-1;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);animation:grid 24s linear infinite}
 @keyframes grid{to{transform:translate(40px,40px)}}
-.hero::after{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-160px;z-index:-1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--brick) 22%,transparent),transparent 65%);animation:glow 9s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-160px;z-index:-1;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%);animation:glow 9s ease-in-out infinite alternate}
 @keyframes glow{to{transform:translate(-80px,60px) scale(1.15)}}
 .hero .wrap>div:first-child>*{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
 .hero .wrap>div:first-child>:nth-child(2){animation-delay:.1s}
@@ -69,7 +69,7 @@ header.scrolled .nav{padding-block:6px}
 @keyframes words{0%,18%{transform:translateY(0)}25%,43%{transform:translateY(-20%)}50%,68%{transform:translateY(-40%)}75%,93%{transform:translateY(-60%)}100%{transform:translateY(-80%)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .facts div{transition:background .25s}
-.facts div:hover{background:color-mix(in srgb,var(--brick) 8%,var(--bg))}
+.facts div:hover{background:var(--tint)}
 
 /* ---------- Botones ---------- */
 .btn{position:relative;overflow:hidden;transition:transform .2s,background .2s,box-shadow .2s}
@@ -141,7 +141,7 @@ header.scrolled .nav{padding-block:6px}
 
 /* ---------- Formulario ---------- */
 input,select,textarea{transition:border-color .2s,box-shadow .2s}
-input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 18%,transparent)}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px var(--ring)}
 
 /* ---------- Botón flotante, aviso y volver arriba ---------- */
 .fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;display:flex;align-items:center;gap:12px}
@@ -185,3 +185,4 @@ body.lang-fade{opacity:.35}
 @media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.facts div:last-child{grid-column:1/-1}}
 html{overflow-x:clip}
 @media(max-width:960px){.links{visibility:hidden;transition:transform .38s cubic-bezier(.2,.8,.2,1),visibility 0s .38s}.menu-open .links{visibility:visible;transition:transform .38s cubic-bezier(.2,.8,.2,1)}}
+.menu-open .fab,.menu-open .totop{opacity:0;visibility:hidden;pointer-events:none}

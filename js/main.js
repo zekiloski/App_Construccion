@@ -105,7 +105,9 @@
   scrim.addEventListener('click', () => setMenu(false));
   for (const a of $$('#menu a')) a.addEventListener('click', () => setMenu(false));
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-  matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+  const wide = matchMedia('(min-width: 961px)');
+  const onWide = e => { if (e.matches) setMenu(false); };
+  if (wide.addEventListener) wide.addEventListener('change', onWide); else if (wide.addListener) wide.addListener(onWide);
 
   /* ---------- Scroll: cabecera, progreso, parallax, volver arriba ---------- */
   const header = $('header');
